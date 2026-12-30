@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="assets/agent-live.png" alt="Vela AI — Agent və Canlı Dinləmə" width="920" />
+  <img width="138" height="127" alt="image" src="https://github.com/user-attachments/assets/e9fb75ee-1ac8-4f97-87d2-22247977b25e" />
+
 </p>
 
 <h1 align="center">Vela</h1>
@@ -24,11 +25,15 @@
 
 | Agent və Canlı Dinləmə | API və Server |
 | :---: | :---: |
-| ![Agent və Canlı Dinləmə](Screenshot 2026-12-30 235008.png) | ![API və Server](assets/api-server.png) |
+| ![Agent və Canlı Dinləmə]<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2c44b646-57ec-4b26-a52f-a33f70010607" />
+| ![API və Server]<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e1dee0ef-2c31-4f47-ac4e-3930e2c07866" />
+ |
 
 | Tətbiqlər | Canlı Ekran Görüntüsü |
 | :---: | :---: |
-| ![Tətbiqlər](assets/apps.png) | ![Canlı Ekran Görüntüsü](assets/screen-live.png) |
+| ![Tətbiqlər]<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a822b57b-da4c-4d92-8cd8-ffb76443c693" />
+ | ![Canlı Ekran Görüntüsü]<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a51dd647-9b07-43d0-9179-06c8812f97e2" />
+ |
 
 ## Əsas İmkanlar
 
