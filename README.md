@@ -60,3 +60,49 @@
 ## Lisenziya
 
 Bu layihə [LICENSE](LICENSE) altında paylaşılır.
+
+
+# 📥 Vela — Yükləmə və Təhlükəsiz Quraşdırma Bələdçisi
+
+Bu bələdçi ilə **Vela.exe** faylını təhlükəsiz şəkildə yükləyib, VirusTotal nəticəsini yoxlayıb və bir neçə dəqiqəyə işə sala bilərsiniz.
+
+---
+
+## 1. Yükləmə (Releases)
+
+1. GitHub repoda sağ tərəfdəki **Releases** bölməsinə keçin (və ya birbaşa [Releases səhifəsinə](https://github.com/kamilazlzddd/Vela/releases) daxil olun)[cite: 10].
+2. Ən son versiyanın (**`v1.0.0`**) altındakı **Assets** bölməsindən **`Vela.exe`** faylını yükləyin.
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b4e0eb27-3c3c-4a16-a58d-e7e2beecf206" />
+
+
+---
+
+## 2. VirusTotal Yoxlaması
+
+Yüklədiyiniz faylın təmiz olduğundan əmin olmaq üçün VirusTotal nəticəsinə baxa bilərsiniz:
+
+- **Fayl:** `Vela.exe`
+- **VirusTotal nəticəsi:** *(https://www.virustotal.com/gui/file/0737610f919948ea8aba507168d81ae49b79cb2d9c1ded0a84adb620c65989c7?nocache=1)*
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2174f8bc-39ab-4a3e-ad01-b6805a3de868" />
+
+
+---
+
+## 3. Addım-addım Quraşdırma və İstifadə
+
+1. Yüklədiyiniz **`Vela.exe`** faylını işə salın (əlavə quraşdırma tələb olunmur).
+   > Windows SmartScreen xəbərdarlığı çıxarsa: **More info → Run anyway** seçin.
+   
+
+2. **API və Server** bölməsinə keçin, API açarınızı (məsələn, Gemini) daxil edin və **Bağla və Yoxla** basın[cite: 8].
+   <!-- BURAYA: API və Server screenshotunu at -->
+
+3. **Agent** bölməsinə qayıdıb səsli və ya yazılı əmr verərək istifadəyə başlayın[cite: 1].
+   <!-- BURAYA: Agent işləyərkən screenshotunu at -->
+
+---
+
+## Əsas `README.md`-yə qayıtmaq
+- [← Ana səhifəyə qayıt (README.md)](README.md)
