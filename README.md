@@ -24,7 +24,7 @@
 
 | Agent və Canlı Dinləmə | API və Server |
 | :---: | :---: |
-| ![Agent və Canlı Dinləmə](assets/agent-live.png) | ![API və Server](assets/api-server.png) |
+| ![Agent və Canlı Dinləmə](Screenshot 2026-12-30 235008.png) | ![API və Server](assets/api-server.png) |
 
 | Tətbiqlər | Canlı Ekran Görüntüsü |
 | :---: | :---: |
