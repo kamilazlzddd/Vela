@@ -1,5 +1,6 @@
 # Vela
-![Uploading image.png…]()
+<img width="1768" height="440" alt="image" src="https://github.com/user-attachments/assets/9a191775-2536-4baf-9cfe-0edd0f6a9dbe" />
+
 
 Windows 10 və 11 üçün Apple macOS üslubunda minimalist, futuristik səs və ekran AI agenti.
 
