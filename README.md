@@ -1,4 +1,5 @@
 # Vela
+![Uploading image.png…]()
 
 Windows 10 və 11 üçün Apple macOS üslubunda minimalist, futuristik səs və ekran AI agenti.
 
